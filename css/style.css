@@ -1,0 +1,127 @@
+.rr{
+    background-color: rgb(211, 210, 210);
+}
+
+.con{
+    background-color: rgb(235, 232, 232);
+}
+
+.news-input{
+    width: 400px;
+}
+
+img{
+    width: 50px;
+    height: 50px;
+}
+
+.news{
+    width: 200px;
+    height: 50px;
+}
+
+.colone{
+    font-size: 9px;
+}
+
+.card img{
+    width: 90px;
+    height: 90px;
+    position: relative;
+    top: 50px;
+}
+
+.card{
+    line-height: 0.2;
+    font-size: 15px;
+}
+
+.line{
+    box-shadow: 0px -3px 0px rgba(241, 14, 14, 0.925);
+}
+
+.mine{
+    line-height: 0.5;
+}
+
+.hpcjw{
+    background-color: rgb(233, 229, 229);
+    border-radius: 20px;
+    font-size: 15px;
+    line-height: 0.4;
+}
+
+.track h6{
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.track{
+    font-size: 12px;
+}
+
+.cards img{
+    width: 80px;
+    height: 80px;
+    box-shadow: 1px 2px 10px 5px rgba(0, 0, 0, 0.5);
+}
+
+.cards{
+    font-weight: bold;
+}
+
+.care{
+    font-size: 13px;
+    
+}
+
+.cares img{
+    width: 60px;
+    height: 60px;
+    position: relative;
+    top: -70px;
+}
+
+.ca img{
+    position: relative;
+    top: -135px;
+    width: 20px;
+    height: 20px;
+}
+
+.sug img{
+    width: 35px;
+}
+
+.sug h6{
+    font-size: 12px;
+    font-weight: bold;
+    position: relative;
+    top: 8px;
+}
+
+.sug{
+    font-size: 11px;
+}
+
+.immg{
+    width: 20px;
+    height: 20px;
+    line-height: 1.5;
+}
+
+.top{
+    font-size: 12px;
+    line-height: 0.4;
+
+}
+
+.top img{
+    width: 70px;
+    height: 70px;
+}
+
+.top h5{
+    font-size: 13px;
+
+}
